@@ -76,7 +76,9 @@
         "steny"
       ],
       "priority": "P1",
-      "status": "planned"
+      "status": "published",
+      "slug": "urovni-shpaklevki-q1-q4",
+      "url": "https://montebuild.com/blog/urovni-shpaklevki-q1-q4/"
     },
     {
       "date": "2026-12-07",
@@ -518,6 +520,11 @@
       "date": "2026-11-23",
       "n": 17,
       "slug": "kak-prinyat-remont-udalenno"
+    },
+    {
+      "date": "2026-11-30",
+      "n": 15,
+      "slug": "urovni-shpaklevki-q1-q4"
     }
   ]
 }
