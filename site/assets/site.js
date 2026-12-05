@@ -46,7 +46,28 @@
       var d = new FormData(f);
       var t = 'Здравствуйте! Заявка с сайта MonteBuild.\nИмя: ' + d.get('name') + '\nТелефон: ' + d.get('phone') +
         (d.get('service') ? '\nУслуга: ' + d.get('service') : '') + (d.get('msg') ? '\nДетали: ' + d.get('msg') : '');
+      if (window.fbq) fbq('track', 'Lead');
       window.open('https://wa.me/' + f.dataset.wa + '?text=' + encodeURIComponent(t), '_blank', 'noopener');
     });
   });
+
+  // 4) Пиксель Meta (ID 3747250425430719): просмотры страниц и клики «связаться» — для рекламы и ретаргетинга
+  if (location.protocol !== 'file:') {
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+    document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '3747250425430719');
+    fbq('track', 'PageView');
+    // Клик по WhatsApp, телефону или Telegram = событие Contact
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href]');
+      if (!a) return;
+      var h = a.getAttribute('href') || '';
+      if (/wa\.me|whatsapp\.com|^tel:|t\.me\//i.test(h)) {
+        fbq('track', 'Contact', { content_name: location.pathname });
+      }
+    }, true);
+  }
 })();
