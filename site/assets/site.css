@@ -259,3 +259,7 @@ tbody th{font-weight:700;width:18%}
 .post-body table th,.post-body table td{font-size:15px}
 .dtable{min-width:600px}
 .dtable tbody th{width:22%}
+
+/* Переключатель стран */
+.country-bar{background:#070807;border-bottom:1px solid #1c231e;font-size:13px}.country-row{display:flex;align-items:center;justify-content:flex-end;gap:6px;height:30px}.country-label{color:#8d978f;margin-right:4px}.country-bar a{color:#cfd6d0;text-decoration:none;padding:3px 10px;border-radius:999px}.country-bar a:hover{color:var(--green)}.country-bar a[aria-current]{background:#1d2a20;color:var(--green);font-weight:700}
+.ptable2{min-width:0}.ptable2 .unit{font-size:13px;color:#8d978f;font-weight:400}.ptable2 td,.ptable2 td:nth-child(2){text-align:right;width:40%;white-space:normal}

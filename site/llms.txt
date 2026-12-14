@@ -73,3 +73,24 @@
 - [Портфолио](https://montebuild.com/portfolio/): фото реальных объектов, до и после
 - [О компании](https://montebuild.com/o-kompanii/): опыт, подход, материалы
 - [Контакты](https://montebuild.com/kontakty/): телефон, WhatsApp, адрес
+
+<!-- me:start -->
+## Черногория (montebuild.com/me/)
+
+MonteBuild работает и в Черногории: Побережье Черногории: Сутоморе, Бар, Будва, Тиват, Котор. Подгорица — по договорённости. Адрес: Ulica Stjepana Mitrova Ljubiše 54, Sutomore 85355, Crna Gora. Связь: WhatsApp https://wa.me/995595019615, Telegram https://t.me/+995595019615. Цены в евро, за работу, «от»:
+
+- [Покраска стен по готовому основанию (2 слоя)](https://montebuild.com/me/malyarnye-raboty/): от 4 € (м²)
+- [Подготовка и покраска стен, уровень Q3](https://montebuild.com/me/malyarnye-raboty/): от 12 € (м² стены)
+- [Уровень Q3+ (Q3 со стеклохолстом)](https://montebuild.com/me/malyarnye-raboty/): от 20 € (м² стены)
+- [Уровень Q4 (под косой свет и глянец)](https://montebuild.com/me/malyarnye-raboty/): от 28 € (м² стены)
+- [Покраска потолка (2 слоя)](https://montebuild.com/me/malyarnye-raboty/): от 4 € (м²)
+- [Венецианская и декоративная штукатурка](https://montebuild.com/me/shtukaturka/): от 25 € (м²)
+- [Удаление плесени с обработкой и восстановлением отделки](https://montebuild.com/me/udalenie-pleseni/): от 15 € (м²)
+- [Установка розетки или выключателя](https://montebuild.com/me/elektroprovodka/): от 10 € (шт)
+- [Электропроводка в квартире под ключ](https://montebuild.com/me/elektroprovodka/): от 25 € (м² квартиры)
+- [Управление ремонтом под ключ](https://montebuild.com/me/upravlenie-remontom/): 15% (смета ремонта)
+- [Присмотр за квартирой: 1 / 2 / 4 визита](https://montebuild.com/me/prismotr-za-kvartiroj/): 60 / 100 / 180 € (месяц)
+- [Управление долгосрочной арендой](https://montebuild.com/me/upravlenie-arendoj/): 10% (ежемесячная аренда)
+- [Поиск жильца для долгосрочной аренды](https://montebuild.com/me/upravlenie-arendoj/): 50% первого месяца (разово)
+- [Управление посуточной арендой: базовый / полный](https://montebuild.com/me/upravlenie-arendoj/): 15% / 25% (доход от аренды)
+<!-- me:end -->
