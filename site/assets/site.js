@@ -44,8 +44,12 @@
     f.addEventListener('submit', function (e) {
       e.preventDefault();
       var d = new FormData(f);
-      var t = 'Здравствуйте! Заявка с сайта MonteBuild.\nИмя: ' + d.get('name') + '\nТелефон: ' + d.get('phone') +
-        (d.get('service') ? '\nУслуга: ' + d.get('service') : '') + (d.get('msg') ? '\nДетали: ' + d.get('msg') : '');
+      // Подписи сообщения на языке страницы (русский по умолчанию, сербский на /me/sr/)
+      var sr = /^sr/i.test(document.documentElement.lang || '');
+      var w = sr ? ['Zdravo! Upit sa sajta MonteBuild.', 'Ime', 'Telefon', 'Usluga', 'Detalji']
+                 : ['Здравствуйте! Заявка с сайта MonteBuild.', 'Имя', 'Телефон', 'Услуга', 'Детали'];
+      var t = w[0] + '\n' + w[1] + ': ' + d.get('name') + '\n' + w[2] + ': ' + d.get('phone') +
+        (d.get('service') ? '\n' + w[3] + ': ' + d.get('service') : '') + (d.get('msg') ? '\n' + w[4] + ': ' + d.get('msg') : '');
       if (window.fbq) fbq('track', 'Lead');
       window.open('https://wa.me/' + f.dataset.wa + '?text=' + encodeURIComponent(t), '_blank', 'noopener');
     });

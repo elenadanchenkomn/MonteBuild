@@ -75,22 +75,22 @@
 - [Контакты](https://montebuild.com/kontakty/): телефон, WhatsApp, адрес
 
 <!-- me:start -->
-## Черногория (montebuild.com/me/)
+## Черногория (montebuild.com/me/; на сербском — montebuild.com/me/sr/)
 
 MonteBuild работает и в Черногории: Побережье Черногории: Сутоморе, Бар, Будва, Тиват, Котор. Подгорица — по договорённости. Адрес: Ulica Stjepana Mitrova Ljubiše 54, Sutomore 85355, Crna Gora. Связь: WhatsApp https://wa.me/995595019615, Telegram https://t.me/+995595019615. Цены в евро, за работу, «от»:
 
-- [Покраска стен по готовому основанию (2 слоя)](https://montebuild.com/me/malyarnye-raboty/): от 4 € (м²)
-- [Подготовка и покраска стен, уровень Q3](https://montebuild.com/me/malyarnye-raboty/): от 12 € (м² стены)
-- [Уровень Q3+ (Q3 со стеклохолстом)](https://montebuild.com/me/malyarnye-raboty/): от 20 € (м² стены)
-- [Уровень Q4 (под косой свет и глянец)](https://montebuild.com/me/malyarnye-raboty/): от 28 € (м² стены)
-- [Покраска потолка (2 слоя)](https://montebuild.com/me/malyarnye-raboty/): от 4 € (м²)
-- [Венецианская и декоративная штукатурка](https://montebuild.com/me/shtukaturka/): от 25 € (м²)
-- [Удаление плесени с обработкой и восстановлением отделки](https://montebuild.com/me/udalenie-pleseni/): от 15 € (м²)
-- [Установка розетки или выключателя](https://montebuild.com/me/elektroprovodka/): от 10 € (шт)
-- [Электропроводка в квартире под ключ](https://montebuild.com/me/elektroprovodka/): от 25 € (м² квартиры)
-- [Управление ремонтом под ключ](https://montebuild.com/me/upravlenie-remontom/): 15% (смета ремонта)
-- [Присмотр за квартирой: 1 / 2 / 4 визита](https://montebuild.com/me/prismotr-za-kvartiroj/): 60 / 100 / 180 € (месяц)
-- [Управление долгосрочной арендой](https://montebuild.com/me/upravlenie-arendoj/): 10% (ежемесячная аренда)
+- [Покраска стен по готовому основанию (2 слоя)](https://montebuild.com/me/malyarnye-raboty/): от 4 € (за м²)
+- [Подготовка и покраска стен, уровень Q3](https://montebuild.com/me/malyarnye-raboty/): от 12 € (за м² стены)
+- [Уровень Q3+ (Q3 со стеклохолстом)](https://montebuild.com/me/malyarnye-raboty/): от 20 € (за м² стены)
+- [Уровень Q4 (под косой свет и глянец)](https://montebuild.com/me/malyarnye-raboty/): от 28 € (за м² стены)
+- [Покраска потолка (2 слоя)](https://montebuild.com/me/malyarnye-raboty/): от 4 € (за м²)
+- [Венецианская и декоративная штукатурка](https://montebuild.com/me/shtukaturka/): от 25 € (за м²)
+- [Удаление плесени с обработкой и восстановлением отделки](https://montebuild.com/me/udalenie-pleseni/): от 15 € (за м²)
+- [Установка розетки или выключателя](https://montebuild.com/me/elektroprovodka/): от 10 € (за шт)
+- [Электропроводка в квартире под ключ](https://montebuild.com/me/elektroprovodka/): от 25 € (за м² квартиры)
+- [Управление ремонтом под ключ](https://montebuild.com/me/upravlenie-remontom/): 15% (от сметы ремонта)
+- [Присмотр за квартирой: 1 / 2 / 4 визита](https://montebuild.com/me/prismotr-za-kvartiroj/): 60 / 100 / 180 € (в месяц)
+- [Управление долгосрочной арендой](https://montebuild.com/me/upravlenie-arendoj/): 10% (от ежемесячной аренды)
 - [Поиск жильца для долгосрочной аренды](https://montebuild.com/me/upravlenie-arendoj/): 50% первого месяца (разово)
-- [Управление посуточной арендой: базовый / полный](https://montebuild.com/me/upravlenie-arendoj/): 15% / 25% (доход от аренды)
+- [Управление посуточной арендой: базовый / полный](https://montebuild.com/me/upravlenie-arendoj/): 15% / 25% (от дохода с аренды)
 <!-- me:end -->
