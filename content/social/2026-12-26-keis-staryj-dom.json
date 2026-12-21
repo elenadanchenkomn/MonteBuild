@@ -1,0 +1,11 @@
+{
+ "slides": [
+  {"kind": "cover", "photo": "photos/obekty/staryj-dom-komnata/posle-1-vid-ot-dveri.jpg", "kicker": "Кейс · До и после", "title": "Комната в старом доме"},
+  {"kind": "photo", "photo": "photos/obekty/staryj-dom-komnata/do-1-treshchina-u-radiatora.jpg", "caption": "До: глубокая трещина под окном у радиатора"},
+  {"kind": "photo", "photo": "photos/obekty/staryj-dom-komnata/posle-2-stena-u-radiatora.jpg", "caption": "После: та же стена"},
+  {"kind": "photo", "photo": "photos/obekty/staryj-dom-komnata/do-3-shkaf-ukryt-plenkoy.jpg", "caption": "До: жёлтые стены, шкаф под плёнкой"},
+  {"kind": "photo", "photo": "photos/obekty/staryj-dom-komnata/posle-3-stena-so-shkafom.jpg", "caption": "После: светло-бежевые стены, свежий карниз"},
+  {"kind": "text", "num": "!", "title": "Что было сложного", "body": "Глубокая трещина у радиатора и старая краска с пятнами и заплатками у пола. Стены проверяли прожектором в боковом свете."},
+  {"kind": "final", "title": "Пришлите фото ваших стен", "body": "WhatsApp +995 595 01 96 15\nскажем, что делать"}
+ ]
+}
