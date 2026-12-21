@@ -133,8 +133,10 @@
         "obekty"
       ],
       "priority": "P1",
-      "status": "needs_author",
-      "notes": "Нужен реальный объект: папка photos/obekty/<объект>/ с фото до/после и info.txt. Если её нет — взять следующую тему из backlog и напомнить владельцу."
+      "status": "published",
+      "notes": "Нужен реальный объект: папка photos/obekty/<объект>/ с фото до/после и info.txt. Если её нет — взять следующую тему из backlog и напомнить владельцу. Выполнено: объект photos/obekty/staryj-dom-komnata/ (без цифр — их нет в info.txt).",
+      "slug": "peredelka-remonta-posle-brigady",
+      "url": "https://montebuild.com/blog/peredelka-remonta-posle-brigady/"
     },
     {
       "date": "2026-12-28",
@@ -539,6 +541,11 @@
       "date": "2026-12-14",
       "n": 3,
       "slug": "kraska-dlya-vlazhnogo-klimata"
+    },
+    {
+      "date": "2026-12-21",
+      "n": 26,
+      "slug": "peredelka-remonta-posle-brigady"
     }
   ]
 }
