@@ -154,8 +154,10 @@
         "steny"
       ],
       "priority": "P1",
-      "status": "planned",
-      "notes": "Без юридических советов сверх общего; рекомендовать проверять договор у юриста."
+      "status": "published",
+      "notes": "Без юридических советов сверх общего; рекомендовать проверять договор у юриста.",
+      "slug": "dogovor-na-remont-kvartiry-v-gruzii",
+      "url": "https://montebuild.com/blog/dogovor-na-remont-kvartiry-v-gruzii/"
     },
     {
       "date": "2027-01-04",
@@ -546,6 +548,11 @@
       "date": "2026-12-21",
       "n": 26,
       "slug": "peredelka-remonta-posle-brigady"
+    },
+    {
+      "date": "2026-12-28",
+      "n": 10,
+      "slug": "dogovor-na-remont-kvartiry-v-gruzii"
     }
   ]
 }
